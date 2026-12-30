@@ -1,0 +1,16 @@
+{
+  "id": "feiyunya_yuetan_gate",
+  "name": "飞云崖月潭寺山门",
+  "location": "贵州 · 黄平",
+  "building_type": "寺院牌坊",
+  "description": "月潭寺坐落在贵州省黄平县飞云崖，紧邻旧时往来湘黔的驿道。明代，寺旁曾设公馆，供过路人歇脚。沿石阶走近山门，先看到的是门洞上方一幅淡墨山水。几座屋宇坐落在山脚，远山只余浅浅的轮廓。再往上看，竖额上的“月潭寺”三字从赭红底色中凸起，两旁拱龛里各立一尊人物。牌坊中央高，两翼逐级降低，柱头的小兽隐在枝叶间。从侧面看，龛沿、题额和柱头伸出墙面的深浅各不相同。墙上红蓝彩绘虽已斑驳，仍能辨出花叶、盘结纹样和门额下方一列衣色各异的小像。",
+  "coordinates": [107.989284, 26.94894],
+  "model_uri": "feiyunya_yuetan_gate_20261230.glb",
+  "gallery": [
+    "feiyunya_yuetan_gate_1.jpg",
+    "feiyunya_yuetan_gate_2.jpg",
+    "feiyunya_yuetan_gate_3.jpg",
+    "feiyunya_yuetan_gate_4.jpg",
+    "feiyunya_yuetan_gate_5.jpg"
+  ]
+}
