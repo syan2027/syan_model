@@ -1,17 +1,5 @@
-# syan_model 静态数据仓库
+# syan_model 已停用
 
-本仓库对应 GitHub 上的 `syan2027/syan_model`。前端仓库 `syan2027/syan` 从本仓库的 `master` 分支读取静态资产数据。
-
-## 目录约定
-
-- 根目录的 `asset_list.json` 是前端读取的资产列表入口。
-- `assets/` 存放各资产的数据，包括模型文件、资产名、资产描述和资产坐标。
-
-## 维护资产
-
-- 新增或移除资产时，一并更新 `asset_list.json` 和对应的资产文件。
-- 重命名或移动资产文件时，同步更新相关引用，确保路径及其大小写和实际文件一致。
-- 变更字段名、坐标格式或路径规则时，同步检查前端解析和渲染逻辑。
-- 验证时检查 `asset_list.json` 能否解析、列表引用的资产是否存在，以及各资产的模型、名称、描述和坐标是否齐全。前端读取以 GitHub `master` 上的文件为准。
+拾檐的资产配置已迁入 `syan2027/syan` 的 `public/catalog/`。后续资产维护、验证与发布均在该仓库进行，请遵循[现行维护说明](https://github.com/syan2027/syan/blob/master/AGENTS.md)。本仓库仅保留迁移说明与历史记录。
 
 所有阿里云操作统一使用 `aliyun-cli`（命令为 `aliyun`）。
